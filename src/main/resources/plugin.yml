@@ -1,0 +1,33 @@
+name: netvision
+version: '${version}'
+main: dev.wise.netvision.NetVisionPlugin
+api-version: '1.21'
+authors: [wise]
+description: ml ac
+commands:
+  nvp:
+    description: NetVision command
+    usage: /nvp help
+    aliases: [netvision]
+permissions:
+  nvp.admin:
+    description: Full NetVision access
+    default: op
+  nvp.menu:
+    description: Open the NetVision menu
+    default: op
+  nvp.ban:
+    description: Use NVP ban
+    default: op
+  nvp.follow:
+    description: Follow players
+    default: op
+  nvp.logs:
+    description: Receive anticheat logs
+    default: op
+  nvp.debug:
+    description: Use debug holograms
+    default: op
+  nvp.bypass:
+    description: Bypass NetVision checks
+    default: false

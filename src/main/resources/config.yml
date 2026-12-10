@@ -1,0 +1,73 @@
+banCommand: "ban %player% 30d -s &cОбнаружено сторонние ПО. &7(Ошибка? - Пришлите видео бана &f<me/wdeveloping&7)"
+
+banTitles: false
+Title: "&#F34242▶ &fТвой client &#F34242◀"
+SubTitle: "&fНе пенит"
+
+banMessage: true
+message: "&#F34242▶ &f%player% думал, что он хакер, но оказался просто забаненным"
+
+nvpBan:
+  command: "ban %player% 999d -s NVP2805"
+  reason: "NVP2805"
+  animationTicks: 110
+  quickTicks: 60
+  longTicks: 170
+  levitationTicks: 100
+  dropItems: true
+  dropFromInventory: true
+  maxDroppedItems: 64
+  invulnerable: true
+
+ml:
+  enabled: true
+  autoBan: false
+  autoBanThreshold: 99.9
+  minHits: 40
+  modelFile: "model.json"
+  samplesFile: "samples.json"
+  learningRate: 0.08
+  epochs: 300
+  l2: 0.002
+  heuristicWeight: 0.55
+  modelWeight: 0.45
+  maxSamples: 20000
+  maxProfileSamples: 64
+  minTrainingSamples: 8
+  recordLimit: 40
+  recordSaveEvery: 16
+  recordAutoTrain: true
+  recordAutoTrainSamples: 16
+
+thresholds:
+  reach: 3.75
+  aimAngle: 5.0
+  cps: 16.0
+  rotation: 55.0
+  intervalStd: 22.0
+  multiTargetWindowMs: 650
+  triggerCooldownMs: 2500
+
+logging:
+  console: true
+  staff: true
+  menuLogSize: 8
+
+menu:
+  title: "Курятник"
+  refreshTicks: 20
+  maxPlayers: 21
+
+holograms:
+  enabled: true
+  updateTicks: 5
+  viewRange: 48.0
+  height: 2.35
+
+follow:
+  restoreGameMode: true
+  actionBar: true
+
+moderation:
+  freeze: true
+  inspect: true
