@@ -167,7 +167,7 @@ public final class NvpCommand implements CommandExecutor, TabCompleter {
                     return true;
                 }
                 LogisticModel model = plugin.models().model();
-                Text.msg(sender, "&8&m----- &cNVP model &8&m-----");
+                Text.msg(sender, "&8&m &c model &8&m");
                 Text.msg(sender, "&7trained: &f" + model.trained() + " &8| &7samples: &f" + model.samples());
                 Text.msg(sender, "&7accuracy: &f" + Text.number(model.accuracy() * 100.0, 2) + "% &8| &7loss: &f" + Text.number(model.loss(), 4));
                 if (model.trained()) {
